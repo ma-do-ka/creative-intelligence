@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero.png" width="100%" alt="Creative Intelligence — Turn Ideas into Stunning Visuals">
+</p>
+
 # Creative Intelligence
 
 [English](#creative-intelligence) · [日本語](#日本語版)
